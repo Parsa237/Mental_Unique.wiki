@@ -82,14 +82,14 @@ Lachen Sie, seien Sie gemütlich, arbeiten Sie und halten Sie sich an unsere Hau
 
 ### **Hausregeln**
 
-   *Schimpfe nicht
-   *Unterscheide nicht
-   *Spamme nicht in der Discord-Gruppe (Link-Betreff)
-   *Höre auf deine Teamkollegen
-   *Der Code verbleibt im Github / Discord / Google Drive
-   *Lachen ist das Beste, was Sie während Ihrer Arbeit tun können
-   *Viel Spaß bei deiner Arbeit
-   *Tu dein Bestes!
+   * Schimpfe nicht
+   * Unterscheide nicht
+   * Spamme nicht in der Discord-Gruppe (Link-Betreff)
+   * Höre auf deine Teamkollegen
+   * Der Code verbleibt im Github / Discord / Google Drive
+   * Lachen ist das Beste, was Sie während Ihrer Arbeit tun können
+   * Viel Spaß bei deiner Arbeit
+   * Tu dein Bestes!
 
 Wenn Sie Fragen zu diesen Hausregeln haben, können Sie den Administrator fragen
 
@@ -115,14 +115,14 @@ Riez, soyez confortable, travaillez et respectez les règles de la maison!
 
 ### **Règles de la maison**
 
-   *Ne pas gronder
-   *Ne pas discriminer
-   *Ne pas spammer dans le groupe Discord (sujet du lien)
-   *Écoutez vos coéquipiers
-   *Le code reste dans le Github / Discord / Google Drive
-   *Le rire est le meilleur que vous puissiez faire pendant votre travail
-   *Amusez-vous dans votre travail
-   *Fais de ton mieux!
+   * Ne pas gronder
+   * Ne pas discriminer
+   * Ne pas spammer dans le groupe Discord (sujet du lien)
+   * Écoutez vos coéquipiers
+   * Le code reste dans le Github / Discord / Google Drive
+   * Le rire est le meilleur que vous puissiez faire pendant votre travail
+   * Amusez-vous dans votre travail
+   * Fais de ton mieux!
 
 Si vous avez des questions sur ces règles de la maison, vous pouvez demander à l'administrateur
 
